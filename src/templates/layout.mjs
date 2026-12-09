@@ -497,6 +497,7 @@ export function renderLayout({
   </a>
 
   <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/whatsapp-tracker.js" defer></script>
 </body>
 </html>`;
 }
