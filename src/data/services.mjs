@@ -15,6 +15,22 @@ export const SERVICES = [
     heroImageMobile: '/assets/img/fachada-angelo-car-hero-720.webp',
     heroAlt: 'Ângelo Car Socorro Mecânico 24 horas em Porto Alegre na Av. Vicente Monteggia',
     whatsappMessage: 'Olá Ângelo Car! Preciso de Socorro Mecânico 24h em Porto Alegre agora.',
+    hours24: true,
+    answerCapsule: {
+      kicker: 'Resposta Direta • Plantão 24h POA',
+      title: 'Como funciona o socorro mecânico 24h em Porto Alegre?',
+      text: 'A Ângelo Car realiza socorro mecânico móvel 24 horas em Porto Alegre (inclusive madrugada, sábados, domingos e feriados), com base própria na Av. Vicente Monteggia, 333 (Cavalhada). Na Zona Sul (Cavalhada, Tristeza, Camaquã, Ipanema, Cristal, Nonoai, Vila Nova, Hípica e Teresópolis), a chegada média varia de 20 a 40 minutos após confirmação via WhatsApp (51) 98428-1009.'
+    },
+    comparisonTable: {
+      headers: ['Situação / Pane', 'Atendimento no Local', 'Tempo Médio (Zona Sul)', 'Ação Recomendada'],
+      rows: [
+        ['Carro não liga (bateria / partida)', 'Diagnóstico de carga, teste de alternador e partida técnica', '20 a 40 min', 'Enviar localização no WhatsApp'],
+        ['Superaquecimento / vazamento de água', 'Avaliação do radiador, mangueiras e bomba d’água sem agravar o motor', '25 a 45 min', 'Desligar o motor e chamar plantão'],
+        ['Luz de injeção piscando / apagou andando', 'Leitura com scanner OBD-II no local e triagem segura', '25 a 45 min', 'Informar modelo e sintoma por fone/WhatsApp'],
+        ['Pane pesada que exige elevador', 'Avaliação inicial e encaminhamento direto para a oficina na Cavalhada', 'Atendimento imediato', 'Aprovar orçamento antes do reparo']
+      ],
+      caption: 'Nota: não realizamos serviços de borracharia/pneu furado. Valores de deslocamento e avaliação informados antes da saída.'
+    },
     overviewTitle: 'Quando chamar o Socorro Mecânico 24h da Ângelo Car',
     overviewText: 'Uma pane inesperada no trânsito, no estacionamento ou de madrugada exige agilidade e clareza. Nosso plantão mecânico móvel atua diretamente em Porto Alegre (com base estratégica na Cavalhada, Zona Sul) para diagnosticar o defeito no local sempre que possível e, nos casos de reparo complexo, encaminhar o veículo para os elevadores da nossa oficina física.',
     symptoms: [
@@ -71,6 +87,22 @@ export const SERVICES = [
     heroImageMobile: '/assets/img/interior-elevadores-oficina.webp',
     heroAlt: 'Serviço de carga de gás e conserto de ar-condicionado automotivo na Ângelo Car em Porto Alegre',
     whatsappMessage: 'Olá Ângelo Car! Quero orçamento para Ar-Condicionado Automotivo (carga de gás / revisão).',
+    priceSpec: { minPrice: '300.00' },
+    answerCapsule: {
+      kicker: 'Resposta Direta • Preço e Processo',
+      title: 'Quanto custa e quanto tempo leva a carga de gás do ar-condicionado automotivo em Porto Alegre?',
+      text: 'Na Ângelo Car (Av. Vicente Monteggia, 333 — Cavalhada, Porto Alegre), a carga de gás do ar-condicionado automotivo custa a partir de R$ 300,00 e leva em média de 40 a 60 minutos. O serviço inclui medição de pressão, aplicação de vácuo técnico para remover umidade e verificação de vazamentos em mangueiras, válvulas e condensador antes de finalizar.'
+    },
+    comparisonTable: {
+      headers: ['Serviço de Ar-Condicionado', 'Quando é Indicado', 'Tempo Médio', 'Referência de Valor'],
+      rows: [
+        ['Carga de gás + vácuo técnico', 'Ar gelando fraco ou após reparo no circuito refrigerante', '40 a 60 min', 'A partir de R$ 300,00'],
+        ['Teste de vazamento (estanqueidade)', 'Gás acabou rápido ou sistema perde pressão em poucos dias', '30 a 50 min', 'Orçamento antes do reparo'],
+        ['Troca de filtro de cabine + higienização', 'Mau cheiro de mofo, poeira ou baixo fluxo de ar no painel', '30 min', 'Sob consulta por modelo'],
+        ['Reparo de mangueiras, válvulas ou compressor', 'Barulho ao ligar A/C, compressor desarmando ou vazamento visível', 'Mesmo dia / sob avaliação', 'Orçamento fechado após teste']
+      ],
+      caption: 'Atendimento na Zona Sul de Porto Alegre: Segunda a Sexta 08h–18h30 e Sábado 08h–13h. Chame no WhatsApp (51) 98428-1009 para confirmar disponibilidade hoje.'
+    },
     overviewTitle: 'Por que o ar-condicionado do carro para de gelar — e como resolvemos de verdade',
     overviewText: 'O gás do ar-condicionado automotivo não acaba sozinho com o tempo: quando ele perde pressão, geralmente existe um microvazamento em mangueiras, retentores, condensador ou válvulas. Na Ângelo Car Oficina Mecânica, além da recarga de gás (a partir de R$ 300), inspecionamos todo o sistema para identificar e corrigir vazamentos, garantindo que o ar volte a gelar com força e durabilidade.',
     symptoms: [
@@ -295,6 +327,22 @@ export const SERVICES = [
     heroImageMobile: '/assets/img/interior-elevadores-oficina.webp',
     heroAlt: 'Diagnóstico com scanner automotivo e injeção eletrônica na Ângelo Car em Porto Alegre',
     whatsappMessage: 'Olá Ângelo Car! Preciso passar o scanner automotivo / verificar luz de injeção.',
+    priceSpec: { price: '150.00' },
+    answerCapsule: {
+      kicker: 'Resposta Direta • Valor Fixo',
+      title: 'Quanto custa passar o scanner automotivo em Porto Alegre?',
+      text: 'Na Ângelo Car Oficina Mecânica (Av. Vicente Monteggia, 333 — Cavalhada, Porto Alegre), o diagnóstico completo com scanner automotivo OBD-II custa R$ 150,00 (valor fixo) e leva cerca de 30 a 40 minutos. Lemos os códigos de falha ativos e históricos e analisamos sensores em tempo real para identificar a causa exata sem trocar peças no chute.'
+    },
+    comparisonTable: {
+      headers: ['Sintoma no Veículo', 'Causas Mais Frequentes', 'Serviço Técnico', 'Referência'],
+      rows: [
+        ['Luz de injeção acesa fixa no painel', 'Sonda lambda, sensor de rotação, combustível ruim ou vela', 'Leitura OBD-II + análise de parâmetros', 'Scanner: R$ 150,00'],
+        ['Carro falhando ou trepidando', 'Bobina de ignição, cabo de vela, vela gasta ou bico injetor', 'Scanner + teste de ignição e bicos', 'Orçamento após leitura'],
+        ['Consumo alto / cheiro de combustível', 'Bico travado aberto, sonda lambda ou corpo de borboleta (TBI) sujo', 'Limpeza de bicos/TBI e regulagem eletrônica', 'Mesmo dia na oficina'],
+        ['Luz de injeção piscando', 'Falha grave de combustão com risco ao catalisador', 'Parar o carro e acionar diagnóstico imediato', 'Oficina 08h–19h ou Socorro 24h']
+      ],
+      caption: 'Atendimento por ordem de chegada todos os dias das 08h às 19h na Cavalhada, Porto Alegre.'
+    },
     overviewTitle: 'Chega de trocar peças no escuro: diagnóstico eletrônico objetivo',
     overviewText: 'A luz de injeção acesa pode indicar desde uma vela desgastada ou bobina com falha até sonda lambda, sensor de rotação, bico injetor entupido ou problema de combustível. Com o scanner automotivo profissional, lemos os códigos de erro e os parâmetros em tempo real do motor para ir direto à causa do problema.',
     symptoms: [

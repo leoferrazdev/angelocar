@@ -1078,6 +1078,86 @@ summary:focus-visible {
   transform: translateY(-2px);
 }
 
+/* ---------- AEO Answer Capsule & Comparison Tables ---------- */
+.answer-capsule {
+  background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);
+  border: 1px solid #CBD5E1;
+  border-left: 4px solid var(--accent-brand);
+  border-radius: 14px;
+  padding: 22px 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+}
+
+.answer-capsule-kicker {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-brand);
+  margin-bottom: 8px;
+}
+
+.answer-capsule h2 {
+  margin: 0 0 10px;
+  font-size: clamp(1.18rem, 2.2vw, 1.45rem);
+  line-height: 1.25;
+}
+
+.answer-capsule p {
+  margin: 0;
+  color: var(--ink-secondary);
+  font-size: 0.98rem;
+  line-height: 1.62;
+}
+
+.aeo-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  background: #FFFFFF;
+}
+
+.aeo-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  min-width: 580px;
+}
+
+.aeo-table th,
+.aeo-table td {
+  padding: 13px 16px;
+  text-align: left;
+  border-bottom: 1px solid #E2E8F0;
+  vertical-align: top;
+}
+
+.aeo-table thead th {
+  background: #0F172A;
+  color: #F8FAFC;
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.aeo-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.aeo-table tbody tr:nth-child(even) {
+  background: #F8FAFC;
+}
+
+.aeo-table-caption {
+  margin: 10px 0 0;
+  font-size: 0.84rem;
+  color: var(--ink-secondary);
+}
+
 /* ---------- Responsive Breakpoints ---------- */
 @media (min-width: 768px) {
   .services-grid {

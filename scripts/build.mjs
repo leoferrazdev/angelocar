@@ -42,7 +42,7 @@ const HOME_FAQS = [
   },
   {
     q: 'Quais serviços vocês NÃO executam na oficina?',
-    a: 'Para manter máxima qualidade e transparência, não executamos serviços de borracharia/pneu furado, geometria/alinhamento/balanceamento, reparo interno de câmbio automático, GNV ou elétrica pesada de chicote/air bag.'
+    a: 'Para manter máxima qualidade e transparência, não executamos serviços de borracharia/pneu furado, geometria/alinhamento/balanceamento, GNV ou reconstrução de chicote elétrico/air bag. Em câmbio automático, realizamos diagnóstico eletrônico via scanner e avaliação/troca de fluido conforme o modelo, sempre com orçamento transparente antes da execução.'
   },
   {
     q: 'Como pedir um orçamento rápido ou chamar socorro agora?',
@@ -198,6 +198,45 @@ function buildServicePage(service) {
 
   const related = SERVICES.filter((s) => s.slug !== service.slug).slice(0, 3);
 
+  const answerCapsuleHtml = service.answerCapsule
+    ? `
+  <!-- Cápsula de Resposta Direta AEO & Tabela Comparativa -->
+  <section class="page-section page-section--white">
+    <div class="container">
+      <div class="answer-capsule">
+        <span class="answer-capsule-kicker">${escapeHtml(service.answerCapsule.kicker)}</span>
+        <h2>${escapeHtml(service.answerCapsule.title)}</h2>
+        <p>${escapeHtml(service.answerCapsule.text)}</p>
+      </div>
+      ${
+        service.comparisonTable
+          ? `<div class="aeo-table-wrap">
+        <table class="aeo-table">
+          <thead>
+            <tr>${service.comparisonTable.headers.map((h) => `<th scope="col">${escapeHtml(h)}</th>`).join('')}</tr>
+          </thead>
+          <tbody>
+            ${service.comparisonTable.rows
+              .map((row) => `<tr>${row.map((cell) => `<td>${escapeHtml(cell)}</td>`).join('')}</tr>`)
+              .join('\n            ')}
+          </tbody>
+        </table>
+      </div>
+      ${service.comparisonTable.caption ? `<p class="aeo-table-caption">${escapeHtml(service.comparisonTable.caption)}</p>` : ''}`
+          : ''
+      }
+      <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px;">
+        <a id="cta-whatsapp-capsule" href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" data-track="whatsapp_click" data-service="${service.slug}" data-location="answer-capsule">
+          Confirmar orçamento / disponibilidade no WhatsApp
+        </a>
+        <a id="cta-ligar-capsule" href="tel:${SITE.phoneHref}" class="btn btn-outline-light btn-sm" data-track="phone_call_click" data-service="${service.slug}" data-location="answer-capsule">
+          Ligar ${SITE.phoneDisplay}
+        </a>
+      </div>
+    </div>
+  </section>`
+    : '';
+
   const bodyHtml = `
   ${renderBreadcrumb(breadcrumbs)}
 
@@ -246,6 +285,7 @@ function buildServicePage(service) {
       </div>
     </div>
   </section>
+  ${answerCapsuleHtml}
 
   <!-- Conteúdo Técnico Aprofundado (Sinais + Diferenciais) -->
   <section class="page-section">
@@ -606,7 +646,7 @@ function buildTermsPage() {
 
         <h2>2. Escopo de atendimento</h2>
         <p>
-          Atendemos veículos de passeio e utilitários leves na área de mecânica geral, motor, freios, suspensão, ar-condicionado automotivo, diagnóstico por scanner e socorro mecânico 24h em Porto Alegre. Serviços fora de nosso escopo (como borracharia/pneus, geometria ou câmbio automático) são informados com transparência antes do atendimento.
+          Atendemos veículos de passeio e utilitários leves na área de mecânica geral, motor, freios, suspensão, ar-condicionado automotivo, diagnóstico por scanner, avaliação/fluido de câmbio automático e socorro mecânico 24h em Porto Alegre. Serviços fora de nosso escopo (como borracharia/pneus, geometria/alinhamento/balanceamento, GNV ou reconstrução de chicote elétrico/air bag) são informados com transparência antes do atendimento.
         </p>
 
         <h2>3. Propriedade intelectual e contato</h2>
@@ -628,6 +668,86 @@ function buildTermsPage() {
       bodyHtml
     })
   );
+}
+
+function buildLlmsFiles() {
+  const llmsTxt = `# ${SITE.brandName}
+
+> Oficina mecânica completa na Zona Sul de Porto Alegre (Cavalhada) e plantão de socorro mecânico móvel 24 horas. Atendimento transparente, elevadores próprios, scanner automotivo com valor fixo e carga de gás de ar-condicionado.
+
+## Dados Oficiais da Entidade (NAP)
+- **Nome:** ${SITE.brandName}
+- **Razão Social:** ${SITE.legalName}
+- **CNPJ:** ${SITE.cnpj}
+- **Endereço:** ${SITE.address.full}
+- **Coordenadas:** ${SITE.geo.latitude}, ${SITE.geo.longitude}
+- **WhatsApp / Plantão 24h:** ${SITE.phoneDisplay} (${SITE.domain}/contato/)
+- **Telefone Fixo:** ${SITE.landlineDisplay}
+- **E-mail:** ${SITE.email}
+- **Avaliação Google:** ${SITE.gbp.ratingValue} estrelas (${SITE.gbp.reviewCount}+ avaliações reais)
+- **Google Maps:** ${SITE.gbp.mapsUrl}
+
+## Horários de Atendimento
+- **Oficina Física (Av. Vicente Monteggia, 333):** ${SITE.hours.workshopLabel}
+- **Socorro Mecânico Móvel:** ${SITE.hours.emergencyLabel}
+- **Ar-Condicionado Automotivo:** ${SITE.hours.airConditioningLabel}
+
+## Valores de Referência Transparentes
+- **Scanner Automotivo OBD-II:** R$ 150,00 (valor fixo)
+- **Carga de Gás de Ar-Condicionado Automotivo:** a partir de R$ 300,00 (inclui vácuo e inspeção de vazamentos)
+- **Demais serviços:** Orçamento claro e aprovado pelo cliente antes de qualquer execução
+
+## Escopo Exato (O que fazemos e NÃO fazemos)
+- **Fazemos:** Socorro mecânico 24h (pane, bateria, partida, superaquecimento), ar-condicionado automotivo, retífica e conserto de motor, freios e suspensão, scanner e injeção eletrônica, revisão e mecânica geral, troca de óleo e filtros, diagnóstico por scanner e fluido de câmbio automático.
+- **Não fazemos:** Borracharia / conserto de pneus, geometria / alinhamento / balanceamento, GNV, air bag / alarme ou reconstrução de chicote elétrico completo.
+
+## Área de Atendimento em Porto Alegre
+${SITE.neighborhoods.map((n) => `${n}`).join(', ')} (Porto Alegre - RS).
+
+## Páginas Principais
+- [Página Inicial](${SITE.domain}/): Visão geral da oficina, estrutura, preços de referência e horários
+${SERVICES.map((s) => `- [${s.shortTitle}](${SITE.domain}/servicos/${s.slug}/): ${s.cardSummary}`).join('\n')}
+- [Sobre a Oficina](${SITE.domain}/sobre/): CNPJ, histórico, elevadores e fotos reais
+- [Contato e Localização](${SITE.domain}/contato/): Formulário direto para WhatsApp, telefone e mapa
+
+## Documentação Completa para IAs
+- [Dossiê Completo (llms-full.txt)](${SITE.domain}/llms-full.txt)
+`;
+
+  const llmsFullTxt = `${llmsTxt}
+
+---
+
+# Detalhamento Completo de Serviços, Tabelas e Perguntas Frequentes
+
+${SERVICES.map((s) => {
+  const capsuleSection = s.answerCapsule
+    ? `\n### Resumo Direto (AEO)\n**${s.answerCapsule.title}**\n${s.answerCapsule.text}\n`
+    : '';
+  const tableSection = s.comparisonTable
+    ? `\n### Tabela de Referência\n| ${s.comparisonTable.headers.join(' | ')} |\n| ${s.comparisonTable.headers.map(() => '---').join(' | ')} |\n${s.comparisonTable.rows.map((r) => `| ${r.join(' | ')} |`).join('\n')}\n`
+    : '';
+  return `## ${s.shortTitle} (${SITE.domain}/servicos/${s.slug}/)
+- **Destaque:** ${s.priceHighlight}
+- **Resumo:** ${s.overviewText}
+${capsuleSection}${tableSection}
+### Sinais Comuns
+${s.symptoms.map((sym) => `- ${sym}`).join('\n')}
+
+### Diferenciais
+${s.differentials.map((dif) => `- ${dif}`).join('\n')}
+
+### Perguntas Frequentes (${s.shortTitle})
+${s.faqs.map((f) => `- **${f.q}** ${f.a}`).join('\n')}
+`;
+}).join('\n---\n\n')}
+
+## Perguntas Frequentes Gerais da Oficina
+${HOME_FAQS.map((f) => `- **${f.q}** ${f.a}`).join('\n')}
+`;
+
+  writePage('llms.txt', llmsTxt);
+  writePage('llms-full.txt', llmsFullTxt);
 }
 
 function buildSitemapAndRobots() {
@@ -656,12 +776,36 @@ ${urls
 </urlset>
 `;
 
-  const robots = `User-agent: *
+  const robots = `# ${SITE.brandName} — Robots & AI Crawlers Policy
+User-agent: *
 Allow: /
 Disallow: /src/
 Disallow: /scripts/
+Disallow: /metricas/
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
 
 Sitemap: ${SITE.domain}/sitemap.xml
+# LLMs Context: ${SITE.domain}/llms.txt
 `;
 
   writePage('sitemap.xml', sitemap);
@@ -678,4 +822,5 @@ buildContatoPage();
 buildPrivacyPage();
 buildTermsPage();
 buildSitemapAndRobots();
-console.log('Build complete: 12 pages + sitemap.xml + robots.txt generated!');
+buildLlmsFiles();
+console.log(`Build complete: ${SERVICES.length + 5} pages + sitemap.xml + robots.txt + llms.txt + llms-full.txt generated!`);

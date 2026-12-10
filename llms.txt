@@ -1,0 +1,48 @@
+# Ângelo Car Oficina Mecânica
+
+> Oficina mecânica completa na Zona Sul de Porto Alegre (Cavalhada) e plantão de socorro mecânico móvel 24 horas. Atendimento transparente, elevadores próprios, scanner automotivo com valor fixo e carga de gás de ar-condicionado.
+
+## Dados Oficiais da Entidade (NAP)
+- **Nome:** Ângelo Car Oficina Mecânica
+- **Razão Social:** ANGELO RICARDO BARBOZA PEREIRA - ME
+- **CNPJ:** 15.048.987/0001-91
+- **Endereço:** Av. Vicente Monteggia, 333 - Cavalhada, Porto Alegre - RS, 91740-290
+- **Coordenadas:** -30.0979562, -51.2252153
+- **WhatsApp / Plantão 24h:** (51) 98428-1009 (https://angelocar.com.br/contato/)
+- **Telefone Fixo:** (51) 3241-7954
+- **E-mail:** angelocarapp@gmail.com
+- **Avaliação Google:** 4.1 estrelas (267+ avaliações reais)
+- **Google Maps:** https://www.google.com/maps/place/%C3%82ngelo+Car+Oficina+Mec%C3%A2nica/@-30.0979562,-51.2252153,17z/data=!4m6!3m5!1s0x9519826099897c97:0x7358932e52d741fb!8m2!3d-30.0979562!4d-51.2252153!16s%2Fg%2F11bw51cyb0?hl=pt-BR
+
+## Horários de Atendimento
+- **Oficina Física (Av. Vicente Monteggia, 333):** Todos os dias, das 08h às 19h (atendimento por ordem de chegada)
+- **Socorro Mecânico Móvel:** Plantão Socorro Mecânico Móvel 24 horas (inclusive madrugada)
+- **Ar-Condicionado Automotivo:** Segunda a Sexta 08h–18h30 | Sábado 08h–13h
+
+## Valores de Referência Transparentes
+- **Scanner Automotivo OBD-II:** R$ 150,00 (valor fixo)
+- **Carga de Gás de Ar-Condicionado Automotivo:** a partir de R$ 300,00 (inclui vácuo e inspeção de vazamentos)
+- **Demais serviços:** Orçamento claro e aprovado pelo cliente antes de qualquer execução
+
+## Escopo Exato (O que fazemos e NÃO fazemos)
+- **Fazemos:** Socorro mecânico 24h (pane, bateria, partida, superaquecimento), ar-condicionado automotivo, retífica e conserto de motor, freios e suspensão, scanner e injeção eletrônica, revisão e mecânica geral, troca de óleo e filtros, diagnóstico por scanner e fluido de câmbio automático.
+- **Não fazemos:** Borracharia / conserto de pneus, geometria / alinhamento / balanceamento, GNV, air bag / alarme ou reconstrução de chicote elétrico completo.
+
+## Área de Atendimento em Porto Alegre
+Cavalhada, Tristeza, Camaquã, Ipanema, Cristal, Nonoai, Vila Nova, Teresópolis, Vila Assunção, Pedra Redonda, Hípica, Restinga, Menino Deus, Azenha, Centro Histórico (Porto Alegre - RS).
+
+## Páginas Principais
+- [Página Inicial](https://angelocar.com.br/): Visão geral da oficina, estrutura, preços de referência e horários
+- [Socorro Mecânico 24h](https://angelocar.com.br/servicos/socorro-mecanico-24h/): Atendimento emergencial 24h em Porto Alegre para pane mecânica, carro que não liga, superaquecimento e suporte rápido no local.
+- [Ar-Condicionado Automotivo](https://angelocar.com.br/servicos/ar-condicionado-automotivo/): Recarga de gás automotivo (a partir de R$ 300), detecção e reparo de vazamentos, troca de filtro de cabine e higienização.
+- [Retífica e Conserto de Motor](https://angelocar.com.br/servicos/retifica-e-conserto-de-motor/): Reparo de motor, troca de junta de cabeçote, correção de superaquecimento, vazamentos de óleo e retífica parcial ou completa.
+- [Mecânica Geral e Revisão](https://angelocar.com.br/servicos/mecanica-geral-e-revisao/): Revisão preventiva, troca de correia dentada, kit embreagem, sistema de arrefecimento e reparos mecânicos completos no elevador.
+- [Freios e Suspensão](https://angelocar.com.br/servicos/freios-e-suspensao/): Troca de pastilhas e discos de freio, fluido de freio, amortecedores, molas, buchas, pivôs, terminais e bieletas.
+- [Scanner e Injeção Eletrônica](https://angelocar.com.br/servicos/scanner-e-injecao-eletronica/): Leitura completa de módulos com scanner automotivo (R$ 150), limpeza de bicos e TBI, velas, bobinas e sensores de injeção.
+- [Troca de Óleo e Filtros](https://angelocar.com.br/servicos/troca-de-oleo-e-filtros/): Troca de óleo sintético, semissintético ou mineral com a especificação correta do motor e substituição dos filtros essenciais.
+- [Conserto de Câmbio Automático](https://angelocar.com.br/servicos/conserto-de-cambio-automatico/): Diagnóstico de falhas na transmissão automática, troca de óleo/fluido de câmbio, verificação de corpo de válvulas, solenoides e reparos.
+- [Sobre a Oficina](https://angelocar.com.br/sobre/): CNPJ, histórico, elevadores e fotos reais
+- [Contato e Localização](https://angelocar.com.br/contato/): Formulário direto para WhatsApp, telefone e mapa
+
+## Documentação Completa para IAs
+- [Dossiê Completo (llms-full.txt)](https://angelocar.com.br/llms-full.txt)

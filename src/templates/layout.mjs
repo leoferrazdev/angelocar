@@ -11,12 +11,36 @@ export function escapeHtml(str = '') {
 }
 
 export function buildLocalBusinessSchema() {
+  const offerCatalogItems = SERVICES.map((service) => {
+    const offerItem = {
+      '@type': 'Offer',
+      itemOffered: {
+        '@type': 'Service',
+        name: `${service.shortTitle} em Porto Alegre`,
+        url: `${SITE.domain}/servicos/${service.slug}/`,
+        description: service.cardSummary
+      },
+      priceCurrency: 'BRL'
+    };
+    if (service.priceSpec?.price) {
+      offerItem.price = service.priceSpec.price;
+    } else if (service.priceSpec?.minPrice) {
+      offerItem.priceSpecification = {
+        '@type': 'PriceSpecification',
+        minPrice: service.priceSpec.minPrice,
+        priceCurrency: 'BRL'
+      };
+    }
+    return offerItem;
+  });
+
   return {
     '@context': 'https://schema.org',
     '@type': 'AutoRepair',
     '@id': `${SITE.domain}/#autorepair`,
     name: SITE.brandName,
     legalName: SITE.legalName,
+    taxID: SITE.cnpj,
     url: SITE.domain,
     logo: `${SITE.domain}/assets/img/logo-angelo-car.webp`,
     image: [
@@ -27,6 +51,17 @@ export function buildLocalBusinessSchema() {
     telephone: SITE.phoneHref,
     email: SITE.email,
     priceRange: '$$',
+    currenciesAccepted: 'BRL',
+    paymentAccepted: 'Pix, Cartão de Crédito, Cartão de Débito, Dinheiro',
+    knowsAbout: [
+      'Socorro Mecânico 24h em Porto Alegre',
+      'Ar-Condicionado Automotivo e Carga de Gás',
+      'Scanner Automotivo OBD-II e Injeção Eletrônica',
+      'Retífica e Conserto de Motor',
+      'Freios e Suspensão Automotiva',
+      'Troca de Óleo e Filtros',
+      'Diagnóstico de Câmbio Automático'
+    ],
     address: {
       '@type': 'PostalAddress',
       streetAddress: SITE.address.street,
@@ -52,10 +87,15 @@ export function buildLocalBusinessSchema() {
       {
         '@type': 'OpeningHoursSpecification',
         dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-        opens: '00:00',
-        closes: '23:59'
+        opens: '08:00',
+        closes: '19:00'
       }
     ],
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Serviços da Ângelo Car Oficina Mecânica em Porto Alegre',
+      itemListElement: offerCatalogItems
+    },
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: SITE.gbp.ratingValue,
@@ -81,7 +121,7 @@ export function buildFaqSchema(faqs) {
 }
 
 export function buildServiceSchema(service) {
-  return {
+  const schema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: `${service.shortTitle} em Porto Alegre`,
@@ -90,12 +130,56 @@ export function buildServiceSchema(service) {
     provider: {
       '@id': `${SITE.domain}/#autorepair`
     },
-    areaServed: {
-      '@type': 'City',
-      name: 'Porto Alegre'
+    areaServed: [
+      { '@type': 'City', name: 'Porto Alegre' },
+      { '@type': 'Place', name: 'Cavalhada, Porto Alegre - RS' },
+      { '@type': 'Place', name: 'Zona Sul, Porto Alegre - RS' }
+    ],
+    availableChannel: {
+      '@type': 'ServiceChannel',
+      serviceUrl: `${SITE.domain}/servicos/${service.slug}/`,
+      servicePhone: {
+        '@type': 'ContactPoint',
+        telephone: SITE.phoneHref,
+        contactType: 'customer service',
+        areaServed: 'BR',
+        availableLanguage: 'Portuguese'
+      }
     },
     url: `${SITE.domain}/servicos/${service.slug}/`
   };
+
+  if (service.hours24) {
+    schema.hoursAvailable = {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      opens: '00:00',
+      closes: '23:59'
+    };
+  }
+
+  if (service.priceSpec?.price) {
+    schema.offers = {
+      '@type': 'Offer',
+      price: service.priceSpec.price,
+      priceCurrency: 'BRL',
+      availability: 'https://schema.org/InStock',
+      url: `${SITE.domain}/servicos/${service.slug}/`
+    };
+  } else if (service.priceSpec?.minPrice) {
+    schema.offers = {
+      '@type': 'Offer',
+      priceSpecification: {
+        '@type': 'PriceSpecification',
+        minPrice: service.priceSpec.minPrice,
+        priceCurrency: 'BRL'
+      },
+      availability: 'https://schema.org/InStock',
+      url: `${SITE.domain}/servicos/${service.slug}/`
+    };
+  }
+
+  return schema;
 }
 
 export function buildBreadcrumbSchema(items) {
@@ -342,6 +426,7 @@ export function renderLayout({
   <meta name="google-site-verification" content="Au77Kpub4K5QsjAs18jylXBD-CyY8qFjvLFX6kkSfCU">
   <meta name="google-site-verification" content="VTSKps2-3rMOUhZgAJPrr9Yv8hk6GG9CuQ0BQxE-U6k">
   <link rel="canonical" href="${canonicalUrl}">
+  <link rel="alternate" type="text/plain" title="Resumo para IAs (llms.txt)" href="${SITE.domain}/llms.txt">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <meta name="theme-color" content="#0F172A">

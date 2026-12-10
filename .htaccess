@@ -8,9 +8,13 @@ RewriteCond %{HTTPS} !=on [OR]
 RewriteCond %{HTTP_HOST} ^www\.angelocar\.com\.br$ [NC]
 RewriteRule ^ https://angelocar.com.br%{REQUEST_URI} [L,R=301]
 
-# 2. Bloquear acesso público a pastas de código-fonte, scripts e metadados git
-RewriteRule ^(src|scripts|\.git)(/|$) - [F,L,NC]
+# 2. Bloquear acesso público a pastas de código-fonte, scripts, métricas e metadados git
+RewriteRule ^(src|scripts|metricas|\.git)(/|$) - [F,L,NC]
 RewriteRule ^(package\.json|README\.md)$ - [F,L,NC]
+
+# 2b. Emitir cabeçalho HTTP Link rel="canonical" limpo quando houver parâmetros UTM / GCLID (elimina duplicidade em IA e GSC)
+RewriteCond %{QUERY_STRING} (^|&)(utm_source|utm_medium|utm_campaign|utm_term|utm_content|gclid|fbclid)= [NC]
+RewriteRule ^(.*)$ - [E=CANONICAL_URI:$1]
 
 # 3. Redirecionamentos de URLs legadas (caso migrem links antigos)
 RewriteRule ^socorro-mecanico-24h/?$ /servicos/socorro-mecanico-24h/ [L,R=301]
@@ -34,12 +38,17 @@ RewriteRule ^retifica/?$ /servicos/retifica-e-conserto-de-motor/ [L,R=301]
   ExpiresByType text/html "access plus 10 minutes"
 </IfModule>
 
-# 6. Cabeçalhos de Segurança e Performance
+# 6. Cabeçalhos de Segurança, Canonicalização HTTP e Performance
 <IfModule mod_headers.c>
   Header set X-Content-Type-Options "nosniff"
   Header set X-Frame-Options "SAMEORIGIN"
   Header set Referrer-Policy "strict-origin-when-cross-origin"
   Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+  Header set Link "<https://angelocar.com.br/%{CANONICAL_URI}e>; rel=\"canonical\"" env=CANONICAL_URI
 </IfModule>
+
+<FilesMatch "^llms(-full)?\.txt$">
+  ForceType "text/plain; charset=utf-8"
+</FilesMatch>
 
 ErrorDocument 404 /index.html

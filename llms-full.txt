@@ -1,0 +1,295 @@
+# Ângelo Car Oficina Mecânica
+
+> Oficina mecânica completa na Zona Sul de Porto Alegre (Cavalhada) e plantão de socorro mecânico móvel 24 horas. Atendimento transparente, elevadores próprios, scanner automotivo com valor fixo e carga de gás de ar-condicionado.
+
+## Dados Oficiais da Entidade (NAP)
+- **Nome:** Ângelo Car Oficina Mecânica
+- **Razão Social:** ANGELO RICARDO BARBOZA PEREIRA - ME
+- **CNPJ:** 15.048.987/0001-91
+- **Endereço:** Av. Vicente Monteggia, 333 - Cavalhada, Porto Alegre - RS, 91740-290
+- **Coordenadas:** -30.0979562, -51.2252153
+- **WhatsApp / Plantão 24h:** (51) 98428-1009 (https://angelocar.com.br/contato/)
+- **Telefone Fixo:** (51) 3241-7954
+- **E-mail:** angelocarapp@gmail.com
+- **Avaliação Google:** 4.1 estrelas (267+ avaliações reais)
+- **Google Maps:** https://www.google.com/maps/place/%C3%82ngelo+Car+Oficina+Mec%C3%A2nica/@-30.0979562,-51.2252153,17z/data=!4m6!3m5!1s0x9519826099897c97:0x7358932e52d741fb!8m2!3d-30.0979562!4d-51.2252153!16s%2Fg%2F11bw51cyb0?hl=pt-BR
+
+## Horários de Atendimento
+- **Oficina Física (Av. Vicente Monteggia, 333):** Todos os dias, das 08h às 19h (atendimento por ordem de chegada)
+- **Socorro Mecânico Móvel:** Plantão Socorro Mecânico Móvel 24 horas (inclusive madrugada)
+- **Ar-Condicionado Automotivo:** Segunda a Sexta 08h–18h30 | Sábado 08h–13h
+
+## Valores de Referência Transparentes
+- **Scanner Automotivo OBD-II:** R$ 150,00 (valor fixo)
+- **Carga de Gás de Ar-Condicionado Automotivo:** a partir de R$ 300,00 (inclui vácuo e inspeção de vazamentos)
+- **Demais serviços:** Orçamento claro e aprovado pelo cliente antes de qualquer execução
+
+## Escopo Exato (O que fazemos e NÃO fazemos)
+- **Fazemos:** Socorro mecânico 24h (pane, bateria, partida, superaquecimento), ar-condicionado automotivo, retífica e conserto de motor, freios e suspensão, scanner e injeção eletrônica, revisão e mecânica geral, troca de óleo e filtros, diagnóstico por scanner e fluido de câmbio automático.
+- **Não fazemos:** Borracharia / conserto de pneus, geometria / alinhamento / balanceamento, GNV, air bag / alarme ou reconstrução de chicote elétrico completo.
+
+## Área de Atendimento em Porto Alegre
+Cavalhada, Tristeza, Camaquã, Ipanema, Cristal, Nonoai, Vila Nova, Teresópolis, Vila Assunção, Pedra Redonda, Hípica, Restinga, Menino Deus, Azenha, Centro Histórico (Porto Alegre - RS).
+
+## Páginas Principais
+- [Página Inicial](https://angelocar.com.br/): Visão geral da oficina, estrutura, preços de referência e horários
+- [Socorro Mecânico 24h](https://angelocar.com.br/servicos/socorro-mecanico-24h/): Atendimento emergencial 24h em Porto Alegre para pane mecânica, carro que não liga, superaquecimento e suporte rápido no local.
+- [Ar-Condicionado Automotivo](https://angelocar.com.br/servicos/ar-condicionado-automotivo/): Recarga de gás automotivo (a partir de R$ 300), detecção e reparo de vazamentos, troca de filtro de cabine e higienização.
+- [Retífica e Conserto de Motor](https://angelocar.com.br/servicos/retifica-e-conserto-de-motor/): Reparo de motor, troca de junta de cabeçote, correção de superaquecimento, vazamentos de óleo e retífica parcial ou completa.
+- [Mecânica Geral e Revisão](https://angelocar.com.br/servicos/mecanica-geral-e-revisao/): Revisão preventiva, troca de correia dentada, kit embreagem, sistema de arrefecimento e reparos mecânicos completos no elevador.
+- [Freios e Suspensão](https://angelocar.com.br/servicos/freios-e-suspensao/): Troca de pastilhas e discos de freio, fluido de freio, amortecedores, molas, buchas, pivôs, terminais e bieletas.
+- [Scanner e Injeção Eletrônica](https://angelocar.com.br/servicos/scanner-e-injecao-eletronica/): Leitura completa de módulos com scanner automotivo (R$ 150), limpeza de bicos e TBI, velas, bobinas e sensores de injeção.
+- [Troca de Óleo e Filtros](https://angelocar.com.br/servicos/troca-de-oleo-e-filtros/): Troca de óleo sintético, semissintético ou mineral com a especificação correta do motor e substituição dos filtros essenciais.
+- [Conserto de Câmbio Automático](https://angelocar.com.br/servicos/conserto-de-cambio-automatico/): Diagnóstico de falhas na transmissão automática, troca de óleo/fluido de câmbio, verificação de corpo de válvulas, solenoides e reparos.
+- [Sobre a Oficina](https://angelocar.com.br/sobre/): CNPJ, histórico, elevadores e fotos reais
+- [Contato e Localização](https://angelocar.com.br/contato/): Formulário direto para WhatsApp, telefone e mapa
+
+## Documentação Completa para IAs
+- [Dossiê Completo (llms-full.txt)](https://angelocar.com.br/llms-full.txt)
+
+
+---
+
+# Detalhamento Completo de Serviços, Tabelas e Perguntas Frequentes
+
+## Socorro Mecânico 24h (https://angelocar.com.br/servicos/socorro-mecanico-24h/)
+- **Destaque:** Atendimento 24h com orçamento claro antes do deslocamento
+- **Resumo:** Uma pane inesperada no trânsito, no estacionamento ou de madrugada exige agilidade e clareza. Nosso plantão mecânico móvel atua diretamente em Porto Alegre (com base estratégica na Cavalhada, Zona Sul) para diagnosticar o defeito no local sempre que possível e, nos casos de reparo complexo, encaminhar o veículo para os elevadores da nossa oficina física.
+
+### Resumo Direto (AEO)
+**Como funciona o socorro mecânico 24h em Porto Alegre?**
+A Ângelo Car realiza socorro mecânico móvel 24 horas em Porto Alegre (inclusive madrugada, sábados, domingos e feriados), com base própria na Av. Vicente Monteggia, 333 (Cavalhada). Na Zona Sul (Cavalhada, Tristeza, Camaquã, Ipanema, Cristal, Nonoai, Vila Nova, Hípica e Teresópolis), a chegada média varia de 20 a 40 minutos após confirmação via WhatsApp (51) 98428-1009.
+
+### Tabela de Referência
+| Situação / Pane | Atendimento no Local | Tempo Médio (Zona Sul) | Ação Recomendada |
+| --- | --- | --- | --- |
+| Carro não liga (bateria / partida) | Diagnóstico de carga, teste de alternador e partida técnica | 20 a 40 min | Enviar localização no WhatsApp |
+| Superaquecimento / vazamento de água | Avaliação do radiador, mangueiras e bomba d’água sem agravar o motor | 25 a 45 min | Desligar o motor e chamar plantão |
+| Luz de injeção piscando / apagou andando | Leitura com scanner OBD-II no local e triagem segura | 25 a 45 min | Informar modelo e sintoma por fone/WhatsApp |
+| Pane pesada que exige elevador | Avaliação inicial e encaminhamento direto para a oficina na Cavalhada | Atendimento imediato | Aprovar orçamento antes do reparo |
+
+### Sinais Comuns
+- Carro não dá partida ou falha ao girar a chave (bateria, motor de arranque ou bomba de combustível)
+- Motor superaquecendo, vazando água do radiador ou acendendo luz de temperatura
+- Correia rompida, barulho metálico súbito ou perda repentina de força
+- Veículo apagou em movimento ou acendeu luz de injeção e entrou em modo de emergência
+- Necessidade de diagnóstico rápido com scanner no local antes de mover o carro
+
+### Diferenciais
+- Plantão real 24 horas por dia, 7 dias por semana (inclusive das 00h às 07h)
+- Base física própria na Av. Vicente Monteggia, 333 (Cavalhada) — não somos intermediários
+- Comunicação direta pelo WhatsApp ou telefone (51) 98428-1009 com o mecânico
+- Orçamento transparente informado antes de executar qualquer serviço
+
+### Perguntas Frequentes (Socorro Mecânico 24h)
+- **O socorro mecânico atende de madrugada em Porto Alegre?** Sim. Nosso plantão de socorro mecânico móvel funciona 24 horas, inclusive no período da madrugada (00h às 07h), sábados, domingos e feriados em Porto Alegre.
+- **Quais regiões de Porto Alegre vocês atendem com mais rapidez?** Nossa base fica na Av. Vicente Monteggia, 333, na Cavalhada. Atendemos com máxima agilidade toda a Zona Sul (Cavalhada, Tristeza, Camaquã, Ipanema, Cristal, Nonoai, Vila Nova, Hípica, Teresópolis) e demais bairros de Porto Alegre.
+- **Vocês fazem serviço de borracharia ou troca de pneu furado?** Não. Somos especializados em mecânica automotiva, socorro mecânico, ar-condicionado e motor. Não executamos serviços de borracharia, remendo de pneu ou vulcanização.
+- **Como faço para solicitar atendimento agora?** Clique no botão de WhatsApp ou ligue diretamente para (51) 98428-1009 informando o bairro onde o veículo está e o que aconteceu.
+
+---
+
+## Ar-Condicionado Automotivo (https://angelocar.com.br/servicos/ar-condicionado-automotivo/)
+- **Destaque:** Carga de gás automotivo a partir de R$ 300,00
+- **Resumo:** O gás do ar-condicionado automotivo não acaba sozinho com o tempo: quando ele perde pressão, geralmente existe um microvazamento em mangueiras, retentores, condensador ou válvulas. Na Ângelo Car Oficina Mecânica, além da recarga de gás (a partir de R$ 300), inspecionamos todo o sistema para identificar e corrigir vazamentos, garantindo que o ar volte a gelar com força e durabilidade.
+
+### Resumo Direto (AEO)
+**Quanto custa e quanto tempo leva a carga de gás do ar-condicionado automotivo em Porto Alegre?**
+Na Ângelo Car (Av. Vicente Monteggia, 333 — Cavalhada, Porto Alegre), a carga de gás do ar-condicionado automotivo custa a partir de R$ 300,00 e leva em média de 40 a 60 minutos. O serviço inclui medição de pressão, aplicação de vácuo técnico para remover umidade e verificação de vazamentos em mangueiras, válvulas e condensador antes de finalizar.
+
+### Tabela de Referência
+| Serviço de Ar-Condicionado | Quando é Indicado | Tempo Médio | Referência de Valor |
+| --- | --- | --- | --- |
+| Carga de gás + vácuo técnico | Ar gelando fraco ou após reparo no circuito refrigerante | 40 a 60 min | A partir de R$ 300,00 |
+| Teste de vazamento (estanqueidade) | Gás acabou rápido ou sistema perde pressão em poucos dias | 30 a 50 min | Orçamento antes do reparo |
+| Troca de filtro de cabine + higienização | Mau cheiro de mofo, poeira ou baixo fluxo de ar no painel | 30 min | Sob consulta por modelo |
+| Reparo de mangueiras, válvulas ou compressor | Barulho ao ligar A/C, compressor desarmando ou vazamento visível | Mesmo dia / sob avaliação | Orçamento fechado após teste |
+
+### Sinais Comuns
+- Ar-condicionado sopra apenas vento quente ou natural mesmo no máximo
+- Demora excessiva para resfriar a cabine nos dias quentes de Porto Alegre
+- Barulho estranho ao acionar o botão A/C ou compressor desarmando sozinho
+- Mau cheiro (cheiro de mofo/poeira) ao ligar a ventilação interna
+- Vidros embaçando com facilidade e baixo fluxo de ar nas saídas do painel
+
+### Diferenciais
+- Carga de gás com vácuo e medição correta a partir de R$ 300,00
+- Diagnóstico real de vazamentos em conexões, válvulas, mangueiras e condensador
+- Troca de filtro de cabine e higienização do sistema de ventilação
+- Atendimento rápido na oficina da Av. Vicente Monteggia, 333 (Cavalhada)
+
+### Perguntas Frequentes (Ar-Condicionado Automotivo)
+- **Quanto custa a carga de gás do ar-condicionado automotivo em Porto Alegre?** Na Ângelo Car, a carga de gás automotivo custa a partir de R$ 300,00. Caso seja identificado vazamento ou necessidade de substituição de peça, passamos o orçamento completo antes de executar.
+- **Quanto tempo demora para fazer a recarga de gás e revisão do ar?** A avaliação com vácuo e recarga de gás costuma levar entre 40 minutos e 1h30, dependendo do veículo e se houver necessidade de corrigir algum vazamento.
+- **Preciso agendar horário para revisar o ar-condicionado?** Atendemos por ordem de chegada na oficina (Av. Vicente Monteggia, 333), mas você pode chamar no WhatsApp (51) 98428-1009 antes de vir para agilizar seu atendimento.
+- **Vocês também fazem troca de filtro de cabine e higienização?** Sim. Trocamos o filtro de cabine (antipólen) e realizamos a higienização para eliminar mau cheiro, fungos e melhorar o fluxo de ar.
+
+---
+
+## Retífica e Conserto de Motor (https://angelocar.com.br/servicos/retifica-e-conserto-de-motor/)
+- **Destaque:** Avaliação técnica transparente antes da abertura do motor
+- **Resumo:** Nem todo problema grave no motor exige uma retífica completa. Muitas vezes, uma junta de cabeçote queimada, falha no arrefecimento, bomba d’água ou retentores resolvidos a tempo evitam um custo muito maior. Nossa equipe avalia compressão, arrefecimento, lubrificação e ruídos internos para entregar a solução tecnicamente correta e segura.
+
+### Sinais Comuns
+- Motor superaquecendo repetidamente ou água baixando rápido no reservatório
+- Fumaça branca, azulada ou escura em excesso saindo pelo escapamento
+- Óleo com aspecto leitoso (água misturada ao óleo) ou consumo excessivo de óleo
+- Batida metálica (raja/tucho/biela) ao acelerar ou em marcha lenta
+- Perda severa de potência, falhas de cilindro ou vazamento intenso de óleo
+
+### Diferenciais
+- Diagnóstico honesto: só recomendamos retífica completa quando realmente necessária
+- Acompanhamento transparente com fotos e explicação das peças desgastadas
+- Montagem técnica com torquímetro, peças de qualidade e revisão do arrefecimento
+- Garantia clara de mão de obra e oficina estabelecida na Cavalhada
+
+### Perguntas Frequentes (Retífica e Conserto de Motor)
+- **Como saber se queimou a junta do cabeçote ou se preciso fazer o motor completo?** Fazemos testes de pressão no sistema de arrefecimento, verificação de mistura de água/óleo e medição de compressão dos cilindros para determinar se o reparo é apenas no cabeçote ou se há desgaste na parte inferior.
+- **Vocês atendem motores a diesel pesado ou apenas carros de passeio e utilitários leves?** Nosso foco principal são veículos de passeio e utilitários leves (gasolina e flex) de todas as montadoras nacionais e importadas.
+- **O serviço de motor tem garantia?** Sim. Todos os serviços de cabeçote e montagem de motor contam com garantia de mão de obra e orientações claras de primeira revisão pós-montagem.
+- **Posso levar o carro de guincho direto para a oficina?** Sim. Nossa entrada na Av. Vicente Monteggia, 333 possui acesso amplo para descarga de plataforma/guincho durante o horário da oficina (08h às 19h).
+
+---
+
+## Mecânica Geral e Revisão (https://angelocar.com.br/servicos/mecanica-geral-e-revisao/)
+- **Destaque:** Atendimento presencial todos os dias das 08h às 19h
+- **Resumo:** Cuidar da manutenção preventiva na hora certa custa uma fração do valor de um conserto emergencial. Na Ângelo Car, inspecionamos os itens críticos de segurança e confiabilidade do seu carro — correia dentada, fluidos, arrefecimento, embreagem, velas, freios e suspensão — explicando o que precisa ser feito agora e o que ainda pode rodar com segurança.
+
+### Sinais Comuns
+- Carro aproximando-se da quilometragem de revisão (10.000 km ou 6 meses)
+- Preparação segura antes de pegar a estrada ou viajar com a família
+- Pedal de embreagem duro, alto ou patinando nas subidas
+- Vazamento de óleo, água ou líquido de arrefecimento na garagem
+- Consumo de combustível elevado, engasgos ou ruídos anormais no cofre do motor
+
+### Diferenciais
+- Oficina física aberta todos os dias das 08h às 19h (inclusive fins de semana)
+- Mais de 267 avaliações reais de motoristas de Porto Alegre no Google
+- Peças de primeira linha e devolução das peças substituídas para conferência
+- Localização fácil na Av. Vicente Monteggia, 333 — Cavalhada
+
+### Perguntas Frequentes (Mecânica Geral e Revisão)
+- **A oficina atende por agendamento ou ordem de chegada?** Atendemos por ordem de chegada todos os dias das 08h às 19h na Av. Vicente Monteggia, 333. Você também pode avisar antes pelo WhatsApp (51) 98428-1009.
+- **Vocês trabalham com carros nacionais e importados?** Sim, atendemos carros de passeio e utilitários leves das principais marcas (Chevrolet, Volkswagen, Fiat, Ford, Renault, Hyundai, Toyota, Honda, Nissan, Peugeot, Citroën, Jeep e outros).
+- **Vocês fazem revisão de câmbio automático ou alinhamento/geometria?** Não realizamos manutenção interna de câmbio automático nem geometria/alinhamento. Nosso foco é mecânica geral, motor, freios, suspensão, ar-condicionado, scanner e socorro 24h.
+- **Qual o intervalo recomendado para trocar a correia dentada?** Em geral entre 50.000 km e 60.000 km (ou 4 anos), conforme o manual do fabricante. Rompimento de correia pode empenar válvulas, por isso a inspeção preventiva é essencial.
+
+---
+
+## Freios e Suspensão (https://angelocar.com.br/servicos/freios-e-suspensao/)
+- **Destaque:** Inspeção visual de freios e suspensão no elevador
+- **Resumo:** O asfalto irregular e paralelepípedos exigem muito do conjunto de suspensão e freios. Rodar com pastilhas no limite danifica os discos e aumenta a distância de frenagem; já amortecedores e pivôs desgastados comprometem a estabilidade em curvas e chuva. Na Ângelo Car, levantamos o veículo no elevador para inspecionar cada folga e componente com clareza.
+
+### Sinais Comuns
+- Chiado agudo, raspagem metálica ou trepidação no volante ao frear
+- Pedal de freio baixo, esponjoso ou luz de freio/ABS acesa no painel
+- Batidas secas na dianteira ou traseira ao passar por lombadas e buracos
+- Carro balançando excessivamente em curvas ou "afundando" a frente nas frenagens
+- Desgaste irregular nos pneus ou folga perceptível na direção
+
+### Diferenciais
+- Inspeção completa no elevador mostrando ao cliente cada peça com folga
+- Troca de pastilhas, discos, cilindros de roda, lonas e sangria de fluido de freio
+- Substituição de amortecedores, kits batente/coifa, bieletas, pivôs e terminais
+- Serviço ágil na Zona Sul (Av. Vicente Monteggia, 333) sem enrolação
+
+### Perguntas Frequentes (Freios e Suspensão)
+- **Quando devo trocar as pastilhas de freio?** Sempre que atingirem menos de 3 mm de material de atrito, apresentarem ruído metálico ou conforme a revisão periódica a cada 10.000 km.
+- **Preciso trocar os discos de freio toda vez que troco as pastilhas?** Não necessariamente. Medimos a espessura mínima e o empenamento do disco; se ainda estiver dentro da tolerância de segurança, substituímos apenas as pastilhas.
+- **Vocês também fazem alinhamento e balanceamento depois de trocar a suspensão?** Não executamos geometria/alinhamento nem balanceamento no local; realizamos toda a parte mecânica de troca dos componentes da suspensão e indicamos quando é recomendável fazer a geometria após o serviço.
+- **Quanto tempo leva uma troca de pastilhas ou amortecedores?** A troca de pastilhas costuma levar cerca de 1 hora, e a substituição de amortecedores/kit suspensão geralmente é concluída no mesmo turno.
+
+---
+
+## Scanner e Injeção Eletrônica (https://angelocar.com.br/servicos/scanner-e-injecao-eletronica/)
+- **Destaque:** Diagnóstico com Scanner Automotivo: R$ 150,00
+- **Resumo:** A luz de injeção acesa pode indicar desde uma vela desgastada ou bobina com falha até sonda lambda, sensor de rotação, bico injetor entupido ou problema de combustível. Com o scanner automotivo profissional, lemos os códigos de erro e os parâmetros em tempo real do motor para ir direto à causa do problema.
+
+### Resumo Direto (AEO)
+**Quanto custa passar o scanner automotivo em Porto Alegre?**
+Na Ângelo Car Oficina Mecânica (Av. Vicente Monteggia, 333 — Cavalhada, Porto Alegre), o diagnóstico completo com scanner automotivo OBD-II custa R$ 150,00 (valor fixo) e leva cerca de 30 a 40 minutos. Lemos os códigos de falha ativos e históricos e analisamos sensores em tempo real para identificar a causa exata sem trocar peças no chute.
+
+### Tabela de Referência
+| Sintoma no Veículo | Causas Mais Frequentes | Serviço Técnico | Referência |
+| --- | --- | --- | --- |
+| Luz de injeção acesa fixa no painel | Sonda lambda, sensor de rotação, combustível ruim ou vela | Leitura OBD-II + análise de parâmetros | Scanner: R$ 150,00 |
+| Carro falhando ou trepidando | Bobina de ignição, cabo de vela, vela gasta ou bico injetor | Scanner + teste de ignição e bicos | Orçamento após leitura |
+| Consumo alto / cheiro de combustível | Bico travado aberto, sonda lambda ou corpo de borboleta (TBI) sujo | Limpeza de bicos/TBI e regulagem eletrônica | Mesmo dia na oficina |
+| Luz de injeção piscando | Falha grave de combustão com risco ao catalisador | Parar o carro e acionar diagnóstico imediato | Oficina 08h–19h ou Socorro 24h |
+
+### Sinais Comuns
+- Luz de injeção eletrônica ou EPC acesa ou piscando no painel
+- Motor falhando, trepidando ou perdendo força nas acelerações
+- Aumento repentino no consumo de gasolina ou etanol
+- Dificuldade na partida a frio ou carro morrendo ao parar no semáforo
+- Cheiro forte de combustível no escapamento ou marcha lenta oscilando
+
+### Diferenciais
+- Valor transparente do diagnóstico por scanner: R$ 150,00
+- Análise de parâmetros em tempo real (não apenas apagar a luz do painel)
+- Limpeza de bicos injetores, corpo de borboleta (TBI), troca de velas, cabos e bobinas
+- Atendimento rápido na Av. Vicente Monteggia, 333 (Cavalhada)
+
+### Perguntas Frequentes (Scanner e Injeção Eletrônica)
+- **Qual o valor para passar o scanner automotivo na Ângelo Car?** O diagnóstico completo com scanner automotivo tem valor fixo e transparente de R$ 150,00.
+- **Posso continuar rodando com a luz da injeção acesa?** Se a luz estiver fixa, recomenda-se passar o scanner o quanto antes para evitar aumento de consumo ou dano ao catalisador. Se estiver piscando, o ideal é parar o carro e chamar nosso socorro mecânico.
+- **Passar o scanner já apaga a luz do painel definitivamente?** Apenas apagar o erro sem corrigir a causa faz a luz voltar a acender. Nosso foco é identificar e resolver o defeito real para que o problema não retorne.
+- **Vocês fazem elétrica automotiva completa (chicote/módulos complexos)?** Atuamos com diagnóstico via scanner, sensores de injeção, bateria, alternador e motor de arranque. Não executamos reconstrução de chicotes complexos ou serviços de air bag/alarme.
+
+---
+
+## Troca de Óleo e Filtros (https://angelocar.com.br/servicos/troca-de-oleo-e-filtros/)
+- **Destaque:** Serviço rápido na hora + checagem de níveis de fluidos
+- **Resumo:** Usar óleo fora da especificação ou estender demais o prazo de troca gera borra, entupimento de galerias e desgaste prematuro que pode levar à retífica do motor. Na Ângelo Car, consultamos a norma correta para o seu modelo (5W30, 5W40, 10W40, 0W20 etc.), trocamos sempre o filtro de óleo junto e revisamos os níveis de arrefecimento e freio.
+
+### Sinais Comuns
+- Atingiu a quilometragem (entre 5.000 km e 10.000 km) ou 6 a 12 meses desde a última troca
+- Comprou um carro seminovo/usado e não tem certeza de quando o óleo foi trocado
+- Óleo muito escuro ou abaixo do nível mínimo na vareta de medição
+- Aviso de manutenção periódica ou luz de pressão de óleo piscando no painel
+
+### Diferenciais
+- Aplicação da viscosidade e norma API/ACEA corretas para cada motor
+- Troca completa de filtro de óleo, ar do motor, combustível e cabine
+- Checagem visual de vazamentos no cárter e níveis de fluidos durante o serviço
+- Etiqueta de controle de quilometragem para você nunca perder o prazo
+
+### Perguntas Frequentes (Troca de Óleo e Filtros)
+- **Devo trocar o filtro de óleo toda vez que troco o óleo do motor?** Sim. Manter o filtro velho contamina o óleo novo imediatamente com impurezas acumuladas, reduzindo a proteção do motor.
+- **Se eu rodo pouco, preciso trocar o óleo mesmo assim?** Sim. Mesmo com baixa quilometragem, o óleo sofre oxidação e contaminação por umidade. Recomenda-se a troca a cada 6 a 12 meses conforme o tipo de lubrificante.
+- **Quanto tempo demora a troca de óleo e filtros?** É um serviço rápido, geralmente concluído em 30 a 45 minutos na nossa oficina da Cavalhada.
+- **Posso pedir o orçamento pelo WhatsApp antes de ir?** Com certeza! Basta enviar o modelo, ano e motor do carro para (51) 98428-1009 que passamos o valor completo de óleo + filtros na hora.
+
+---
+
+## Conserto de Câmbio Automático (https://angelocar.com.br/servicos/conserto-de-cambio-automatico/)
+- **Destaque:** Diagnóstico eletrônico da transmissão com scanner
+- **Resumo:** Problemas no câmbio automático costumam assustar pelo custo, mas nem todo sintoma significa que a caixa inteira precisa ser reconstruída. Muitas vezes, falhas como trancos entre marchas, atraso no engate ou mensagens de erro são causadas por óleo degradado, baixo nível de fluido, solenoides com defeito ou falha em sensores de velocidade. Na Ângelo Car, passamos o scanner automotivo para identificar os códigos de falha da transmissão e indicar a solução correta.
+
+### Sinais Comuns
+- Trancos fortes ao engatar D (Drive), R (Ré) ou durante as trocas de marchas
+- Câmbio patinando: o motor acelera, o giro sobe mas o carro demora a desenvolver velocidade
+- Atraso excessivo para engatar a marcha ou carro sem força nas arrancadas e subidas
+- Câmbio travado em modo de segurança / emergência (geralmente fixo em 3ª marcha)
+- Luz de advertência de transmissão ou injeção acesa no painel de instrumentos
+- Vazamento de fluido avermelhado ou escuro embaixo do veículo na garagem
+
+### Diferenciais
+- Diagnóstico eletrônico avançado com leitura de parâmetros da transmissão via scanner
+- Avaliação honesta: diferenciação clara entre falha de fluido/sensores e desgaste mecânico pesado
+- Troca de óleo de câmbio automático e filtro seguindo as especificações da montadora
+- Atendimento presencial na Av. Vicente Monteggia, 333 (Cavalhada, Zona Sul de Porto Alegre)
+
+### Perguntas Frequentes (Conserto de Câmbio Automático)
+- **O que pode causar tranco no câmbio automático?** Os trancos geralmente ocorrem por fluido de transmissão vencido/baixo nível, solenoides do corpo de válvulas travando, desgaste em coxins do motor/câmbio ou descalibração do módulo eletrônico.
+- **De quanto em quanto tempo devo trocar o óleo do câmbio automático?** A recomendação média varia entre 40.000 km e 60.000 km (ou 3 a 5 anos), dependendo do modelo do carro e do regime de uso. Óleo vencido perde viscosidade e causa desgaste precoce dos discos de embreagem internos.
+- **O que significa quando o câmbio entra em modo de emergência?** O módulo eletrônico detecta uma anomalia de pressão, temperatura ou rotação e trava o câmbio em uma marcha fixa (geralmente 3ª) para proteger o conjunto até a oficina. Traga o carro para passar o scanner assim que o aviso aparecer.
+- **Vocês atendem todos os tipos de câmbio (CVT, automatizado, automático convencional)?** Sim, avaliamos transmissões automáticas convencionais (com conversor de torque), câmbios CVT e automatizados das principais montadoras que rodam em Porto Alegre.
+
+
+## Perguntas Frequentes Gerais da Oficina
+- **Onde fica a Ângelo Car Oficina Mecânica em Porto Alegre?** Ficamos na Av. Vicente Monteggia, 333, no bairro Cavalhada, Zona Sul de Porto Alegre (RS), CEP 91740-290. Temos acesso direto pela avenida e pátio com elevadores.
+- **Qual é o horário de atendimento da oficina física e do socorro 24h?** Nossa oficina física atende todos os dias das 08h às 19h por ordem de chegada. Já o nosso plantão de socorro mecânico móvel atende 24 horas por dia, inclusive na madrugada (00h às 07h), em Porto Alegre.
+- **Quanto custa a carga de gás do ar-condicionado e o scanner automotivo?** A carga de gás de ar-condicionado automotivo parte de R$ 300,00 (com avaliação de vazamentos). O diagnóstico completo com scanner automotivo custa R$ 150,00.
+- **Quais serviços vocês NÃO executam na oficina?** Para manter máxima qualidade e transparência, não executamos serviços de borracharia/pneu furado, geometria/alinhamento/balanceamento, GNV ou reconstrução de chicote elétrico/air bag. Em câmbio automático, realizamos diagnóstico eletrônico via scanner e avaliação/troca de fluido conforme o modelo, sempre com orçamento transparente antes da execução.
+- **Como pedir um orçamento rápido ou chamar socorro agora?** Clique no botão de WhatsApp ou ligue diretamente para (51) 98428-1009 informando o modelo do carro, o bairro e o que está acontecendo.
