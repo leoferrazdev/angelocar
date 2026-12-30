@@ -10,7 +10,7 @@ export const SERVICES = [
     heroBadge: 'Plantão 24 Horas • Inclusive Madrugada',
     heroLead: 'Seu carro parou na rua, na garagem ou não liga? Nossa equipe de socorro mecânico móvel atende Porto Alegre e Zona Sul 24 horas por dia com diagnóstico rápido no local e suporte direto na oficina.',
     cardSummary: 'Atendimento emergencial 24h em Porto Alegre para pane mecânica, carro que não liga, superaquecimento e suporte rápido no local.',
-    priceHighlight: 'Atendimento 24h com orçamento claro antes do deslocamento',
+    priceHighlight: 'Atendimento 24h com avaliação clara antes do serviço',
     heroImage: '/assets/img/fachada-angelo-car-hero.webp',
     heroImageMobile: '/assets/img/fachada-angelo-car-hero-720.webp',
     heroAlt: 'Ângelo Car Socorro Mecânico 24 horas em Porto Alegre na Av. Vicente Monteggia',
@@ -86,7 +86,7 @@ export const SERVICES = [
     heroImage: '/assets/img/interior-elevadores-oficina.webp',
     heroImageMobile: '/assets/img/interior-elevadores-oficina.webp',
     heroAlt: 'Serviço de carga de gás e conserto de ar-condicionado automotivo na Ângelo Car em Porto Alegre',
-    whatsappMessage: 'Olá Ângelo Car! Quero orçamento para Ar-Condicionado Automotivo (carga de gás / revisão).',
+    whatsappMessage: 'Olá Ângelo Car! Gostaria de agendar avaliação de Ar-Condicionado Automotivo (carga de gás / revisão) na oficina.',
     priceSpec: { minPrice: '300.00' },
     answerCapsule: {
       kicker: 'Resposta Direta • Preço e Processo',
@@ -205,7 +205,7 @@ export const SERVICES = [
     navTitle: 'Mecânica Geral',
     tag: 'Oficina Presencial',
     title: 'Mecânica Geral e Revisão em Porto Alegre | Ângelo Car',
-    metaDescription: 'Oficina mecânica geral na Cavalhada, Porto Alegre. Revisão preventiva, correia dentada, embreagem e manutenção completa todo dia. Peça orçamento.',
+    metaDescription: 'Oficina mecânica geral na Cavalhada, Porto Alegre. Revisão preventiva, correia dentada, embreagem e manutenção completa todo dia. Agende sua avaliação.',
     h1: 'Oficina Mecânica Geral e Revisão Automotiva em Porto Alegre',
     heroBadge: 'Oficina Aberta Todos os Dias • 08h às 19h',
     heroLead: 'Manutenção preventiva e corretiva para veículos nacionais e importados na Cavalhada, Zona Sul de Porto Alegre. Revisão de viagem, correia dentada, embreagem, radiador, alternador e motor de arranque com preço justo.',
@@ -261,7 +261,7 @@ export const SERVICES = [
     navTitle: 'Freios e Suspensão',
     tag: 'Segurança Veicular',
     title: 'Freios e Suspensão em Porto Alegre (Zona Sul) | Ângelo Car',
-    metaDescription: 'Troca de pastilhas e discos de freio, amortecedores, pivôs, buchas e revisão de suspensão na Cavalhada, Porto Alegre. Segurança e orçamento rápido.',
+    metaDescription: 'Troca de pastilhas e discos de freio, amortecedores, pivôs, buchas e revisão de suspensão na Cavalhada, Porto Alegre. Agende sua avaliação presencial.',
     h1: 'Freios e Suspensão Automotiva na Zona Sul de Porto Alegre',
     heroBadge: 'Revisão Completa no Elevador • Cavalhada',
     heroLead: 'Barulho ao passar em buracos, freio assobiando ou pedal baixo? Fazemos troca de pastilhas, discos, fluido de freio, amortecedores, bandejas, pivôs e bieletas com foco total na sua segurança.',
@@ -389,7 +389,7 @@ export const SERVICES = [
     navTitle: 'Troca de Óleo',
     tag: 'Manutenção Rápida',
     title: 'Troca de Óleo e Filtros em Porto Alegre | Ângelo Car',
-    metaDescription: 'Troca de óleo do motor e filtros de óleo, ar, combustível e cabine na Cavalhada, Porto Alegre. Atendimento rápido na hora. Peça seu orçamento.',
+    metaDescription: 'Troca de óleo do motor e filtros de óleo, ar, combustível e cabine na Cavalhada, Porto Alegre. Atendimento rápido presencial na oficina.',
     h1: 'Troca de Óleo e Filtros em Porto Alegre com Especificação Correta',
     heroBadge: 'Atendimento Rápido • Todos os Dias 08h–19h',
     heroLead: 'Proteja a vida útil do seu motor utilizando o lubrificante na viscosidade exata recomendada pela montadora. Fazemos troca de óleo do motor, filtro de óleo, ar, combustível e cabine na Cavalhada, Porto Alegre.',
@@ -398,7 +398,7 @@ export const SERVICES = [
     heroImage: '/assets/img/rampa-acesso-oficina.webp',
     heroImageMobile: '/assets/img/rampa-acesso-oficina.webp',
     heroAlt: 'Acesso à oficina Ângelo Car para troca de óleo e filtros na Cavalhada, Porto Alegre',
-    whatsappMessage: 'Olá Ângelo Car! Quero fazer orçamento de Troca de Óleo e Filtros para o meu carro.',
+    whatsappMessage: 'Olá Ângelo Car! Gostaria de agendar uma Troca de Óleo e Filtros na oficina.',
     overviewTitle: 'O lubrificante certo é o seguro de vida do seu motor',
     overviewText: 'Usar óleo fora da especificação ou estender demais o prazo de troca gera borra, entupimento de galerias e desgaste prematuro que pode levar à retífica do motor. Na Ângelo Car, consultamos a norma correta para o seu modelo (5W30, 5W40, 10W40, 0W20 etc.), trocamos sempre o filtro de óleo junto e revisamos os níveis de arrefecimento e freio.',
     symptoms: [
@@ -433,8 +433,8 @@ export const SERVICES = [
         a: 'É um serviço rápido, geralmente concluído em 30 a 45 minutos na nossa oficina da Cavalhada.'
       },
       {
-        q: 'Posso pedir o orçamento pelo WhatsApp antes de ir?',
-        a: 'Com certeza! Basta enviar o modelo, ano e motor do carro para (51) 98428-1009 que passamos o valor completo de óleo + filtros na hora.'
+        q: 'Vocês passam orçamento pelo WhatsApp antes de levar o carro?',
+        a: 'Não passamos orçamento sem avaliar o veículo presencialmente. Pelo WhatsApp (51) 98428-1009 você pode tirar dúvidas e confirmar disponibilidade para trazer seu carro à nossa oficina na Cavalhada, onde verificamos a especificação exata e passamos o valor fechado antes de executar.'
       }
     ]
   }

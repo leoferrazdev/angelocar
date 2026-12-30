@@ -45,8 +45,8 @@ const HOME_FAQS = [
     a: 'Para manter máxima qualidade e transparência, não executamos serviços de borracharia/pneu furado, geometria/alinhamento/balanceamento, GNV ou reconstrução de chicote elétrico/air bag. Em câmbio automático, realizamos diagnóstico eletrônico via scanner e avaliação/troca de fluido conforme o modelo, sempre com orçamento transparente antes da execução.'
   },
   {
-    q: 'Como pedir um orçamento rápido ou chamar socorro agora?',
-    a: 'Clique no botão de WhatsApp ou ligue diretamente para (51) 98428-1009 informando o modelo do carro, o bairro e o que está acontecendo.'
+    q: 'Vocês passam orçamento pelo WhatsApp ou telefone?',
+    a: 'Não passamos orçamento sem avaliar o veículo presencialmente na oficina. Pelo WhatsApp ou telefone (51) 98428-1009 você pode tirar dúvidas, confirmar horários, agendar sua visita na Cavalhada ou acionar o socorro mecânico 24h.'
   }
 ];
 
@@ -108,7 +108,7 @@ function buildHomePage() {
       <div class="section-header">
         <span class="section-kicker">Nossas Especialidades</span>
         <h2>Serviços Automotivos Completos em Porto Alegre</h2>
-        <p>Escolha o serviço que você precisa para ver detalhes técnicos, sinais de alerta e solicitar orçamento direto com a oficina.</p>
+        <p>Escolha o serviço que você precisa para ver detalhes técnicos, sinais de alerta e agendar sua avaliação presencial na oficina.</p>
       </div>
       <div class="services-grid">
         ${SERVICES.map(
@@ -162,14 +162,14 @@ function buildHomePage() {
         <div>
           <span class="section-kicker">Atendimento Direto</span>
           <h2>Precisa de mecânico ou socorro 24h em Porto Alegre?</h2>
-          <p>Fale agora com a equipe da Ângelo Car pelo WhatsApp ou telefone. Orçamento claro, sem surpresas e atendimento ágil na Zona Sul.</p>
+          <p>Fale agora com a equipe da Ângelo Car pelo WhatsApp ou telefone para tirar dúvidas, agendar avaliação presencial na Cavalhada ou acionar o socorro 24h.</p>
         </div>
         <div class="cta-banner-actions">
           <a id="cta-whatsapp-footer-banner" href="${waHome}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-track="whatsapp_click" data-service="home" data-location="bottom-banner">Chamar no WhatsApp</a>
           <a id="cta-ligar-footer-banner" href="tel:${SITE.phoneHref}" class="btn btn-outline-dark" data-track="phone_call_click" data-service="home" data-location="bottom-banner">Ligar ${SITE.phoneDisplay}</a>
         </div>
       </div>
-      ${renderQuoteForm({ defaultService: 'Socorro Mecânico 24h', formTitle: 'Solicite um orçamento rápido' })}
+      ${renderQuoteForm({ defaultService: 'Socorro Mecânico 24h', formTitle: 'Agende sua avaliação na oficina' })}
     </div>
   </section>`;
 
@@ -179,7 +179,7 @@ function buildHomePage() {
     canonicalPath: '/',
     currentNav: 'home',
     schemas: [buildFaqSchema(HOME_FAQS)],
-    whatsappMessage: 'Olá Ângelo Car! Vim pelo site angelocar.com.br e gostaria de um orçamento.',
+    whatsappMessage: 'Olá Ângelo Car! Vim pelo site angelocar.com.br e gostaria de agendar atendimento na oficina.',
     serviceSlug: 'home',
     bodyHtml
   });
@@ -227,7 +227,7 @@ function buildServicePage(service) {
       }
       <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px;">
         <a id="cta-whatsapp-capsule" href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" data-track="whatsapp_click" data-service="${service.slug}" data-location="answer-capsule">
-          Confirmar orçamento / disponibilidade no WhatsApp
+          Confirmar disponibilidade / agendar no WhatsApp
         </a>
         <a id="cta-ligar-capsule" href="tel:${SITE.phoneHref}" class="btn btn-outline-light btn-sm" data-track="phone_call_click" data-service="${service.slug}" data-location="answer-capsule">
           Ligar ${SITE.phoneDisplay}
@@ -249,7 +249,7 @@ function buildServicePage(service) {
         <p class="hero-lead">${escapeHtml(service.heroLead)}</p>
         <div class="hero-cta-group">
           <a id="cta-whatsapp-hero" href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-track="whatsapp_click" data-service="${service.slug}" data-location="hero">
-            Orçamento de ${escapeHtml(service.navTitle)} no WhatsApp
+            Agendar ${escapeHtml(service.navTitle)} no WhatsApp
           </a>
           <a id="cta-ligar-hero" href="tel:${SITE.phoneHref}" class="btn btn-outline-dark" data-track="phone_call_click" data-service="${service.slug}" data-location="hero">
             Ligar ${SITE.phoneDisplay}
@@ -342,7 +342,7 @@ function buildServicePage(service) {
   <!-- Formulário Pré-configurado com o Serviço + Localização -->
   <section class="page-section">
     <div class="container two-col-grid" style="align-items:start;">
-      ${renderQuoteForm({ defaultService: service.shortTitle, formTitle: `Orçamento de ${service.shortTitle}` })}
+      ${renderQuoteForm({ defaultService: service.shortTitle, formTitle: `Agendar avaliação de ${service.shortTitle}` })}
       <div class="info-panel">
         <h3>Atendimento na Cavalhada e toda Porto Alegre</h3>
         <p style="color:var(--ink-secondary);margin:0 0 14px;">
@@ -586,12 +586,12 @@ function buildPrivacyPage() {
 
         <h2>1. Dados coletados</h2>
         <p>
-          Ao utilizar nosso formulário de orçamento ou clicar em nossos canais de WhatsApp e telefone, você pode fornecer voluntariamente dados como nome, número de telefone, modelo do veículo, bairro e descrição do problema mecânico. Nosso site também pode utilizar cookies técnicos e de medição de desempenho (como Google Analytics e Google Ads) para mensurar a eficácia de nossas campanhas e melhorar a experiência de navegação.
+          Ao utilizar nosso formulário de contato ou clicar em nossos canais de WhatsApp e telefone, você pode fornecer voluntariamente dados como nome, número de telefone, modelo do veículo, bairro e descrição do problema mecânico. Nosso site também pode utilizar cookies técnicos e de medição de desempenho (como Google Analytics e Google Ads) para mensurar a eficácia de nossas campanhas e melhorar a experiência de navegação.
         </p>
 
         <h2>2. Finalidade do uso dos dados</h2>
         <ul>
-          <li>Responder solicitações de orçamento, agendamento e despacho de socorro mecânico 24h;</li>
+          <li>Responder solicitações de agendamento, avaliação presencial e despacho de socorro mecânico 24h;</li>
           <li>Comunicar status de diagnóstico, valores e conclusão de serviços automotivos;</li>
           <li>Medir conversões de anúncios e melhorar o desempenho técnico do site.</li>
         </ul>
@@ -641,7 +641,7 @@ function buildTermsPage() {
 
         <h2>1. Informações e orçamentos</h2>
         <p>
-          As informações publicadas neste site têm caráter informativo sobre os serviços prestados pela ${escapeHtml(SITE.brandName)}. Valores de referência (como scanner automotivo a R$ 150,00 ou carga de gás de ar-condicionado a partir de R$ 300,00) podem variar conforme modelo do veículo, necessidade de peças adicionais ou diagnóstico presencial. Nenhum serviço é executado sem aprovação prévia do cliente.
+          As informações publicadas neste site têm caráter informativo sobre os serviços prestados pela ${escapeHtml(SITE.brandName)}. Valores de referência (como scanner automotivo a R$ 150,00 ou carga de gás de ar-condicionado a partir de R$ 300,00) podem variar conforme modelo do veículo, necessidade de peças adicionais ou diagnóstico presencial. Orçamentos definitivos são fornecidos exclusivamente após avaliação presencial do veículo na oficina — não passamos orçamentos fechados pelo WhatsApp sem inspeção técnica. Nenhum serviço é executado sem aprovação prévia do cliente.
         </p>
 
         <h2>2. Escopo de atendimento</h2>
@@ -695,7 +695,7 @@ function buildLlmsFiles() {
 ## Valores de Referência Transparentes
 - **Scanner Automotivo OBD-II:** R$ 150,00 (valor fixo)
 - **Carga de Gás de Ar-Condicionado Automotivo:** a partir de R$ 300,00 (inclui vácuo e inspeção de vazamentos)
-- **Demais serviços:** Orçamento claro e aprovado pelo cliente antes de qualquer execução
+- **Demais serviços:** Orçamento passado exclusivamente após avaliação presencial do veículo na oficina (não fazemos orçamento fechado pelo WhatsApp sem inspeção técnica)
 
 ## Escopo Exato (O que fazemos e NÃO fazemos)
 - **Fazemos:** Socorro mecânico 24h (pane, bateria, partida, superaquecimento), ar-condicionado automotivo, retífica e conserto de motor, freios e suspensão, scanner e injeção eletrônica, revisão e mecânica geral, troca de óleo e filtros, diagnóstico por scanner e fluido de câmbio automático.

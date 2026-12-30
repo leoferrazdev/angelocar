@@ -22,7 +22,7 @@
 ## Valores de Referência Transparentes
 - **Scanner Automotivo OBD-II:** R$ 150,00 (valor fixo)
 - **Carga de Gás de Ar-Condicionado Automotivo:** a partir de R$ 300,00 (inclui vácuo e inspeção de vazamentos)
-- **Demais serviços:** Orçamento claro e aprovado pelo cliente antes de qualquer execução
+- **Demais serviços:** Orçamento passado exclusivamente após avaliação presencial do veículo na oficina (não fazemos orçamento fechado pelo WhatsApp sem inspeção técnica)
 
 ## Escopo Exato (O que fazemos e NÃO fazemos)
 - **Fazemos:** Socorro mecânico 24h (pane, bateria, partida, superaquecimento), ar-condicionado automotivo, retífica e conserto de motor, freios e suspensão, scanner e injeção eletrônica, revisão e mecânica geral, troca de óleo e filtros, diagnóstico por scanner e fluido de câmbio automático.
@@ -53,7 +53,7 @@ Cavalhada, Tristeza, Camaquã, Ipanema, Cristal, Nonoai, Vila Nova, Teresópolis
 # Detalhamento Completo de Serviços, Tabelas e Perguntas Frequentes
 
 ## Socorro Mecânico 24h (https://angelocar.com.br/servicos/socorro-mecanico-24h/)
-- **Destaque:** Atendimento 24h com orçamento claro antes do deslocamento
+- **Destaque:** Atendimento 24h com avaliação clara antes do serviço
 - **Resumo:** Uma pane inesperada no trânsito, no estacionamento ou de madrugada exige agilidade e clareza. Nosso plantão mecânico móvel atua diretamente em Porto Alegre (com base estratégica na Cavalhada, Zona Sul) para diagnosticar o defeito no local sempre que possível e, nos casos de reparo complexo, encaminhar o veículo para os elevadores da nossa oficina física.
 
 ### Resumo Direto (AEO)
@@ -258,7 +258,7 @@ Na Ângelo Car Oficina Mecânica (Av. Vicente Monteggia, 333 — Cavalhada, Port
 - **Devo trocar o filtro de óleo toda vez que troco o óleo do motor?** Sim. Manter o filtro velho contamina o óleo novo imediatamente com impurezas acumuladas, reduzindo a proteção do motor.
 - **Se eu rodo pouco, preciso trocar o óleo mesmo assim?** Sim. Mesmo com baixa quilometragem, o óleo sofre oxidação e contaminação por umidade. Recomenda-se a troca a cada 6 a 12 meses conforme o tipo de lubrificante.
 - **Quanto tempo demora a troca de óleo e filtros?** É um serviço rápido, geralmente concluído em 30 a 45 minutos na nossa oficina da Cavalhada.
-- **Posso pedir o orçamento pelo WhatsApp antes de ir?** Com certeza! Basta enviar o modelo, ano e motor do carro para (51) 98428-1009 que passamos o valor completo de óleo + filtros na hora.
+- **Vocês passam orçamento pelo WhatsApp antes de levar o carro?** Não passamos orçamento sem avaliar o veículo presencialmente. Pelo WhatsApp (51) 98428-1009 você pode tirar dúvidas e confirmar disponibilidade para trazer seu carro à nossa oficina na Cavalhada, onde verificamos a especificação exata e passamos o valor fechado antes de executar.
 
 ---
 
@@ -292,4 +292,4 @@ Na Ângelo Car Oficina Mecânica (Av. Vicente Monteggia, 333 — Cavalhada, Port
 - **Qual é o horário de atendimento da oficina física e do socorro 24h?** Nossa oficina física atende todos os dias das 08h às 19h por ordem de chegada. Já o nosso plantão de socorro mecânico móvel atende 24 horas por dia, inclusive na madrugada (00h às 07h), em Porto Alegre.
 - **Quanto custa a carga de gás do ar-condicionado e o scanner automotivo?** A carga de gás de ar-condicionado automotivo parte de R$ 300,00 (com avaliação de vazamentos). O diagnóstico completo com scanner automotivo custa R$ 150,00.
 - **Quais serviços vocês NÃO executam na oficina?** Para manter máxima qualidade e transparência, não executamos serviços de borracharia/pneu furado, geometria/alinhamento/balanceamento, GNV ou reconstrução de chicote elétrico/air bag. Em câmbio automático, realizamos diagnóstico eletrônico via scanner e avaliação/troca de fluido conforme o modelo, sempre com orçamento transparente antes da execução.
-- **Como pedir um orçamento rápido ou chamar socorro agora?** Clique no botão de WhatsApp ou ligue diretamente para (51) 98428-1009 informando o modelo do carro, o bairro e o que está acontecendo.
+- **Vocês passam orçamento pelo WhatsApp ou telefone?** Não passamos orçamento sem avaliar o veículo presencialmente na oficina. Pelo WhatsApp ou telefone (51) 98428-1009 você pode tirar dúvidas, confirmar horários, agendar sua visita na Cavalhada ou acionar o socorro mecânico 24h.

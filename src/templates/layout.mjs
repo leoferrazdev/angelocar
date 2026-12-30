@@ -216,7 +216,7 @@ export function renderBreadcrumb(items) {
   </nav>`;
 }
 
-export function renderQuoteForm({ defaultService = 'Socorro Mecânico 24h', formTitle = 'Peça seu orçamento rápido pelo WhatsApp' } = {}) {
+export function renderQuoteForm({ defaultService = 'Socorro Mecânico 24h', formTitle = 'Agende sua avaliação presencial pelo WhatsApp' } = {}) {
   const options = SERVICES.map(
     (s) =>
       `<option value="${escapeHtml(s.shortTitle)}"${s.shortTitle === defaultService ? ' selected' : ''}>${escapeHtml(s.shortTitle)}</option>`
@@ -259,7 +259,7 @@ export function renderQuoteForm({ defaultService = 'Socorro Mecânico 24h', form
       <button id="btn-enviar-orcamento" type="submit" class="btn btn-whatsapp" data-track="form_submit_click" data-service="${escapeHtml(defaultService)}" data-location="form-orcamento">
         Enviar para o WhatsApp Agora
       </button>
-      <p class="form-note">Seus dados são usados apenas para atendimento do orçamento. Leia nossa <a href="/politica-de-privacidade/" style="text-decoration:underline;">Política de Privacidade</a>.</p>
+      <p class="form-note">Seus dados são usados apenas para agendamento e atendimento na oficina. Orçamentos são passados somente após avaliação presencial do veículo. Leia nossa <a href="/politica-de-privacidade/" style="text-decoration:underline;">Política de Privacidade</a>.</p>
     </form>
   </div>`;
 }
@@ -376,7 +376,7 @@ export function renderLayout({
   currentNav = '',
   ogImage = '/assets/img/fachada-angelo-car-hero.webp',
   schemas = [],
-  whatsappMessage = 'Olá Ângelo Car! Vim pelo site angelocar.com.br e gostaria de um orçamento.',
+  whatsappMessage = 'Olá Ângelo Car! Vim pelo site angelocar.com.br e gostaria de agendar atendimento na oficina.',
   serviceSlug = 'geral',
   bodyHtml
 }) {
