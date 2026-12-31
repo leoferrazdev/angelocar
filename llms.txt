@@ -22,7 +22,8 @@
 ## Valores de Referência Transparentes
 - **Scanner Automotivo OBD-II:** R$ 150,00 (valor fixo)
 - **Carga de Gás de Ar-Condicionado Automotivo:** a partir de R$ 300,00 (inclui vácuo e inspeção de vazamentos)
-- **Demais serviços:** Orçamento passado exclusivamente após avaliação presencial do veículo na oficina (não fazemos orçamento fechado pelo WhatsApp sem inspeção técnica)
+- **Troca de óleo de câmbio automático:** Consulta de valor disponível pelo WhatsApp (informando modelo, ano e motorização)
+- **Demais serviços (consertos, diagnósticos e listas de peças):** Orçamento passado exclusivamente após avaliação presencial do veículo na oficina — não orçamos reparos nem listas de terceiros por telefone/WhatsApp sem examinar o carro
 
 ## Escopo Exato (O que fazemos e NÃO fazemos)
 - **Fazemos:** Socorro mecânico 24h (pane, bateria, partida, superaquecimento), ar-condicionado automotivo, retífica e conserto de motor, freios e suspensão, scanner e injeção eletrônica, revisão e mecânica geral, troca de óleo e filtros, diagnóstico por scanner e fluido de câmbio automático.

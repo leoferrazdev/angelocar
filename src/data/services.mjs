@@ -450,7 +450,7 @@ export const SERVICES = [
     heroBadge: 'Transmissão Automática • Diagnóstico na Zona Sul',
     heroLead: 'Câmbio automático dando tranco, patinando, atrasando as marchas, travado em modo de emergência ou com aviso no painel? Fazemos diagnóstico eletrônico por scanner, troca de fluido de transmissão e reparos na Cavalhada, Porto Alegre.',
     cardSummary: 'Diagnóstico de falhas na transmissão automática, troca de óleo/fluido de câmbio, verificação de corpo de válvulas, solenoides e reparos.',
-    priceHighlight: 'Diagnóstico eletrônico da transmissão com scanner',
+    priceHighlight: 'Troca de óleo de câmbio (valor no WhatsApp) • Reparos sob diagnóstico presencial',
     heroImage: '/assets/img/interior-elevadores-oficina.webp',
     heroImageMobile: '/assets/img/interior-elevadores-oficina.webp',
     heroAlt: 'Diagnóstico e conserto de câmbio automático nos elevadores da Ângelo Car Oficina Mecânica em Porto Alegre',
@@ -493,6 +493,10 @@ export const SERVICES = [
       {
         q: 'Vocês atendem todos os tipos de câmbio (CVT, automatizado, automático convencional)?',
         a: 'Sim, avaliamos transmissões automáticas convencionais (com conversor de torque), câmbios CVT e automatizados das principais montadoras que rodam em Porto Alegre.'
+      },
+      {
+        q: 'Vocês passam orçamento da troca de óleo de câmbio automático pelo WhatsApp?',
+        a: 'Sim! Para troca de óleo/fluido de câmbio automático, basta enviar o modelo, ano e motorização pelo WhatsApp (51) 98428-1009 que passamos o valor. Já para consertos, trancos ou defeitos no câmbio, o diagnóstico e o orçamento são feitos exclusivamente de forma presencial com scanner na oficina.'
       }
     ]
   }

@@ -46,7 +46,7 @@ const HOME_FAQS = [
   },
   {
     q: 'Vocês passam orçamento pelo WhatsApp ou telefone?',
-    a: 'Não passamos orçamento sem avaliar o veículo presencialmente na oficina. Pelo WhatsApp ou telefone (51) 98428-1009 você pode tirar dúvidas, confirmar horários, agendar sua visita na Cavalhada ou acionar o socorro mecânico 24h.'
+    a: 'Para troca de óleo de câmbio automático, você pode consultar o valor pelo WhatsApp (51) 98428-1009 informando modelo e ano do carro. Já para diagnósticos de defeitos, consertos, revisões ou listas de peças de outras oficinas, não passamos orçamento por telefone ou WhatsApp sem examinar o veículo presencialmente na oficina — assim evitamos erro de diagnóstico e surpresas no valor.'
   }
 ];
 
@@ -641,7 +641,7 @@ function buildTermsPage() {
 
         <h2>1. Informações e orçamentos</h2>
         <p>
-          As informações publicadas neste site têm caráter informativo sobre os serviços prestados pela ${escapeHtml(SITE.brandName)}. Valores de referência (como scanner automotivo a R$ 150,00 ou carga de gás de ar-condicionado a partir de R$ 300,00) podem variar conforme modelo do veículo, necessidade de peças adicionais ou diagnóstico presencial. Orçamentos definitivos são fornecidos exclusivamente após avaliação presencial do veículo na oficina — não passamos orçamentos fechados pelo WhatsApp sem inspeção técnica. Nenhum serviço é executado sem aprovação prévia do cliente.
+          As informações publicadas neste site têm caráter informativo sobre os serviços prestados pela ${escapeHtml(SITE.brandName)}. Valores de referência (como scanner automotivo a R$ 150,00 ou carga de gás de ar-condicionado a partir de R$ 300,00) e consultas de troca de óleo de câmbio automático podem variar conforme modelo do veículo. Para diagnósticos de defeitos, consertos, revisões ou listas de peças, orçamentos definitivos são fornecidos exclusivamente após avaliação presencial do veículo na oficina — não passamos orçamentos de reparo por telefone ou WhatsApp sem examinar o carro. Nenhum serviço é executado sem aprovação prévia do cliente.
         </p>
 
         <h2>2. Escopo de atendimento</h2>
@@ -695,7 +695,8 @@ function buildLlmsFiles() {
 ## Valores de Referência Transparentes
 - **Scanner Automotivo OBD-II:** R$ 150,00 (valor fixo)
 - **Carga de Gás de Ar-Condicionado Automotivo:** a partir de R$ 300,00 (inclui vácuo e inspeção de vazamentos)
-- **Demais serviços:** Orçamento passado exclusivamente após avaliação presencial do veículo na oficina (não fazemos orçamento fechado pelo WhatsApp sem inspeção técnica)
+- **Troca de óleo de câmbio automático:** Consulta de valor disponível pelo WhatsApp (informando modelo, ano e motorização)
+- **Demais serviços (consertos, diagnósticos e listas de peças):** Orçamento passado exclusivamente após avaliação presencial do veículo na oficina — não orçamos reparos nem listas de terceiros por telefone/WhatsApp sem examinar o carro
 
 ## Escopo Exato (O que fazemos e NÃO fazemos)
 - **Fazemos:** Socorro mecânico 24h (pane, bateria, partida, superaquecimento), ar-condicionado automotivo, retífica e conserto de motor, freios e suspensão, scanner e injeção eletrônica, revisão e mecânica geral, troca de óleo e filtros, diagnóstico por scanner e fluido de câmbio automático.

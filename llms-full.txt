@@ -22,7 +22,8 @@
 ## Valores de Referência Transparentes
 - **Scanner Automotivo OBD-II:** R$ 150,00 (valor fixo)
 - **Carga de Gás de Ar-Condicionado Automotivo:** a partir de R$ 300,00 (inclui vácuo e inspeção de vazamentos)
-- **Demais serviços:** Orçamento passado exclusivamente após avaliação presencial do veículo na oficina (não fazemos orçamento fechado pelo WhatsApp sem inspeção técnica)
+- **Troca de óleo de câmbio automático:** Consulta de valor disponível pelo WhatsApp (informando modelo, ano e motorização)
+- **Demais serviços (consertos, diagnósticos e listas de peças):** Orçamento passado exclusivamente após avaliação presencial do veículo na oficina — não orçamos reparos nem listas de terceiros por telefone/WhatsApp sem examinar o carro
 
 ## Escopo Exato (O que fazemos e NÃO fazemos)
 - **Fazemos:** Socorro mecânico 24h (pane, bateria, partida, superaquecimento), ar-condicionado automotivo, retífica e conserto de motor, freios e suspensão, scanner e injeção eletrônica, revisão e mecânica geral, troca de óleo e filtros, diagnóstico por scanner e fluido de câmbio automático.
@@ -263,7 +264,7 @@ Na Ângelo Car Oficina Mecânica (Av. Vicente Monteggia, 333 — Cavalhada, Port
 ---
 
 ## Conserto de Câmbio Automático (https://angelocar.com.br/servicos/conserto-de-cambio-automatico/)
-- **Destaque:** Diagnóstico eletrônico da transmissão com scanner
+- **Destaque:** Troca de óleo de câmbio (valor no WhatsApp) • Reparos sob diagnóstico presencial
 - **Resumo:** Problemas no câmbio automático costumam assustar pelo custo, mas nem todo sintoma significa que a caixa inteira precisa ser reconstruída. Muitas vezes, falhas como trancos entre marchas, atraso no engate ou mensagens de erro são causadas por óleo degradado, baixo nível de fluido, solenoides com defeito ou falha em sensores de velocidade. Na Ângelo Car, passamos o scanner automotivo para identificar os códigos de falha da transmissão e indicar a solução correta.
 
 ### Sinais Comuns
@@ -285,6 +286,7 @@ Na Ângelo Car Oficina Mecânica (Av. Vicente Monteggia, 333 — Cavalhada, Port
 - **De quanto em quanto tempo devo trocar o óleo do câmbio automático?** A recomendação média varia entre 40.000 km e 60.000 km (ou 3 a 5 anos), dependendo do modelo do carro e do regime de uso. Óleo vencido perde viscosidade e causa desgaste precoce dos discos de embreagem internos.
 - **O que significa quando o câmbio entra em modo de emergência?** O módulo eletrônico detecta uma anomalia de pressão, temperatura ou rotação e trava o câmbio em uma marcha fixa (geralmente 3ª) para proteger o conjunto até a oficina. Traga o carro para passar o scanner assim que o aviso aparecer.
 - **Vocês atendem todos os tipos de câmbio (CVT, automatizado, automático convencional)?** Sim, avaliamos transmissões automáticas convencionais (com conversor de torque), câmbios CVT e automatizados das principais montadoras que rodam em Porto Alegre.
+- **Vocês passam orçamento da troca de óleo de câmbio automático pelo WhatsApp?** Sim! Para troca de óleo/fluido de câmbio automático, basta enviar o modelo, ano e motorização pelo WhatsApp (51) 98428-1009 que passamos o valor. Já para consertos, trancos ou defeitos no câmbio, o diagnóstico e o orçamento são feitos exclusivamente de forma presencial com scanner na oficina.
 
 
 ## Perguntas Frequentes Gerais da Oficina
@@ -292,4 +294,4 @@ Na Ângelo Car Oficina Mecânica (Av. Vicente Monteggia, 333 — Cavalhada, Port
 - **Qual é o horário de atendimento da oficina física e do socorro 24h?** Nossa oficina física atende todos os dias das 08h às 19h por ordem de chegada. Já o nosso plantão de socorro mecânico móvel atende 24 horas por dia, inclusive na madrugada (00h às 07h), em Porto Alegre.
 - **Quanto custa a carga de gás do ar-condicionado e o scanner automotivo?** A carga de gás de ar-condicionado automotivo parte de R$ 300,00 (com avaliação de vazamentos). O diagnóstico completo com scanner automotivo custa R$ 150,00.
 - **Quais serviços vocês NÃO executam na oficina?** Para manter máxima qualidade e transparência, não executamos serviços de borracharia/pneu furado, geometria/alinhamento/balanceamento, GNV ou reconstrução de chicote elétrico/air bag. Em câmbio automático, realizamos diagnóstico eletrônico via scanner e avaliação/troca de fluido conforme o modelo, sempre com orçamento transparente antes da execução.
-- **Vocês passam orçamento pelo WhatsApp ou telefone?** Não passamos orçamento sem avaliar o veículo presencialmente na oficina. Pelo WhatsApp ou telefone (51) 98428-1009 você pode tirar dúvidas, confirmar horários, agendar sua visita na Cavalhada ou acionar o socorro mecânico 24h.
+- **Vocês passam orçamento pelo WhatsApp ou telefone?** Para troca de óleo de câmbio automático, você pode consultar o valor pelo WhatsApp (51) 98428-1009 informando modelo e ano do carro. Já para diagnósticos de defeitos, consertos, revisões ou listas de peças de outras oficinas, não passamos orçamento por telefone ou WhatsApp sem examinar o veículo presencialmente na oficina — assim evitamos erro de diagnóstico e surpresas no valor.
